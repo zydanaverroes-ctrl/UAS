@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+    <style type="text/tailwind"></style>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-clifford: #da373d;
+      }
+    </style>
+    <title>Coba Tailwind via CDN</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link href="
+      https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
+      " rel="stylesheet">
+      <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+      <div id="preloader">
+    <p class="loading-text">Loading...</p>
+    <div class="loading-bar">
+      <div class="loading-progress"></div>
+    </div>
+</div>
+ 
+    <div class="cursor-in"></div>
+    
+    <nav id="nav"
+      class="p-5 bg-white shadow md:flex md:items-center md:justify-between">
+      <div class="flex items-center justify-between ">
+        <span class="text-2xl font-[Poppins] font-bold text-[#755737]"> KAWAN KORAN</span>
+        
+        <span id="menuBtn" class="mx-2 text-3xl cursor-pointer md:hidden">
+           <a href="#" class="mx-2 hover:text-white"><i class="fa-solid fa-bars"></i></a>
+        </span>
+      </div>
+     
+        
+        <ul id="menuList" class="md:flex md:items-center  md:z-auto md:static absolute bg-white w-full left-0 md:w-auto md:py-0 py-4 pl-7 md:pl-0 md:opacity-100 opacity-0 top--[400px] transition-all ease-in duration-500 h-50 md:h-auto ">
+          <li class="mx-4 my-6 md:my-0"><a class="hover:underline underline-offset-8 hover:transition-all duration-250 hover:text-[#B18659] hover:font-bold hover:decoration-3" href="#home" >Home</a></li>
+          <li class="mx-4 my-6 md:my-0"><a class="hover:underline underline-offset-8 hover:transition-all duration-250 hover:text-[#B18659] hover:font-bold hover:decoration-3"href="#About" >About</a></li>
+          <li class="mx-4 my-6 md:my-0"><a class="hover:underline underline-offset-8 hover:transition-all duration-250 hover:text-[#B18659] hover:font-bold hover:decoration-3"href="#menu" >Menu</a></li>
+          <li class="mx-4 my-6 md:my-0"><a class="hover:underline underline-offset-8 hover:transition-all duration-250 hover:text-[#B18659] hover:font-bold hover:decoration-3"href="#contact" >Contact</a></li>
+        
+ <button class="mx-4 px-6 py-2 font-medium text-white rounded-ee-3xl rounded-ss-3xl bg-[#B18659] hover:bg-[#81603d] hover:border-2 border-[#755737] hover:bg-transparent hover:text-[#755737]  hover:rounded-s-3xl hover:rounded-e-3xl hover:rounded-ee-none hover:rounded-ss-none hover:transition-all duration-500">Order Now</button></ul>
+      
+    </nav>
+    <!-- floating button -->
+    <button id="toTopBtn"
+  class="fixed bottom-6 right-6 w-12 h-12 rounded-full z-[999]
+  bg-[#B18659] text-white flex items-center justify-center shadow-lg
+  hover:scale-110 hover:bg-[#8c6843] transition-all duration-300">
+  <i class="text-xl fa-solid fa-arrow-up"></i>
+</button>
+    
+    <!-- ---------------------###########################------------------------ -->
+    <!-- ---------------------###########################------------------------ -->
+     
+    <section class="pt-0 mt-0 bg-center bg-cover md:h-200 h-180" style="background-image: url('icon1.png');" id="home">
+      
+      <div
+        class="flex flex-col items-start gap-6 pt-40 mt-10 ml-20 md:flex-row md:items-center"
+        data-aos="fade-down"
+        data-aos-duration="1500"
+      >
+        <p class="mb-5 font-sans text-4xl font-bold text-[#755737]"></p>
+        <p class="mb-2 font-sans text-4xl font-bold text-[#755737]">
+          Hi! <br /><span>Enjoy your reading with coffee </span><br /><span
+            class="mb-60 font-sans text-xl font-thin text-[#B18659]"
+          >
+            <span class="font-serif font-bold">KAWAN KORAN</span>-tempat di
+            mana rasa,waktu, dan generasi saling bertemu.</span
+          ><br />
+          <button
+            class="text-base bg-[#B18659] hover:bg-[#755737] text-white fo font-bold rounded-3xl pr-3 pl-3 pt-3 mt-3 pb-3 
+            hover:border-2 border-[#755737] hover:bg-transparent hover:text-[#755737]
+            hover:scale-105   hover:transition-all duration-500 hover:rounded-ss-sm hover:rounded-ee-sm hover:rounded-s-sm hover:rounded-e-sm hover:cursor-pointer"
+          >
+            Read More
+          </button>
+        </p>
+        <div class="w-100 h-100">
+          <img class="rounded-3xl" src="hero.jpg" alt="" />
+        </div>
+      </div>
+    </section>
+    <!-- ---------------------###########################------------------------ -->
+    <!-- ---------------------###########################------------------------ -->
+    <!-- ---------------------###########################------------------------ -->
+    <section id="About" class="w-full mt-1 ml-3 md:ml-5 h-200">
+      <div
+        class="bg-[#faf1d7] h-190 md:h-190 md:m-10 rounded-3xl shadow-sm m-5"
+        data-aos="fade-up"
+        data-aos-duration="1500  "
+      >
+        <div>
+          <p
+            class="pt-10 font-sans text-6xl font-bold border-opacity-100 ml-25 md:ml-120 text-[#523a21] bg-[#faf1d7] mb-15"
+          >
+            <span class="text-[#d4cbaf]">About</span> us
+          </p>
+        </div>
+        <div class="gap-10 mt-20 mb-20 ml-10 flex-flex md:flex md:flex-row md:ml-20">
+          <img class="rounded-3xl w-70 h-70 md:w-120 md:h-120" src="about.png" alt="" />
+          <p
+            class="font-sans text-xs md:text-xl font-normal text-[#755737] text-left leading-6 md:leading-12 mr-20"
+          >
+            Kawan Koran terinspirasi dari ritual sederhana: <br />
+            <span class="font-bold"
+              >secangkir kopi, halaman koran, dan momen tenang yang sering kita
+              rindukan.</span
+            >
+            <br /> <br>
+            Kami memadukan kehangatan gaya lama dengan sentuhan modern — tempat
+            di mana aroma kopi klasik bertemu energi anak muda yang penuh
+            cerita. Di sini, setiap gelas bukan sekadar minuman. Ia adalah jeda
+            kecil, ruang aman, dan teman sunyi yang selalu siap menemani. <br />
+            Selamat datang di Kawan Koran —
+            <span class="font-bold"
+              >di mana rasa, waktu, dan kenangan menyeduh dirinya sendiri.</span
+            >
+            <button class="ml-0 md:ml-2 pl-4 pr-4 bg-white rounded-3xl hover:border-2 border-[#755737] 
+             hover:text-[#755737]
+            hover:scale-105 hover:transition-all duration-500 hover:rounded-ss-sm hover:rounded-ee-sm hover:rounded-s-sm
+            hover:rounded-e-sm hover:cursor-pointer hover:bg-[#faf1d7]">Selengkapnya <i class="fas fa-angle-right"></i> </button>
+          </p>
+          
+
+        </div>
+      </div>
+    </section>
+    <!-- ---------------------###########################------------------------ -->
+    <!-- ---------------------###########################------------------------ -->
+    <!-- ---------------------###########################------------------------ -->
+    <section id="menu" class="">
+      <div>
+        <div>
+          <p class="pt-10 font-sans text-6xl font-bold border-opacity-100 ml-25 md:ml-135 text-[#523a21] mb-15">Our Menu</p>
+        </div>
+        <div class="grid gap-0 ml-20 md:ml-10 md:grid md:grid-cols-4 md:mr-50 md:ml-50 md:justify-items-center grid-row-4">
+          
+          <!-- #1 -->
+          <div class="mb-5 rounded-lg bg-[#faf1d7] w-80 h-70 md:w-50 md:h-80 hover:drop-shadow-2xl"data-aos="fade-right"data-aos-duration="1500">
+            <img class="pl-5 rounded-lg h-50 w-70" src="ekspresso.png" alt="">
+            <p class="font-sans text-xl md:text-2xl font-bold text-[#755737] pl-5 text-left ">Long Black </p>
+            <p class="font-sans text-xs md:text-xl font-normal text-[#755737] pl-5 text-left ">Bold intense brew</p>
+          </div>
+          
+        <!-- #2 -->
+        <div class="mb-5 rounded-lg bg-[#faf1d7] w-80 h-70 md:w-50 md:h-80 hover:drop-shadow-2xl"data-aos="fade-right"data-aos-duration="1500">
+          <img class="pl-5 rounded-lg h-50 w-70" src="menu4.png" alt="">
+          <p class="font-sans text-2xl font-bold text-[#755737] pl-5 text-left ">Americano</p>
+          <p class="font-sans text-xs md:text-xl font-normal text-[#755737] pl-5 text-left ">Classic strong coffee</p>
+        </div>
+        <!-- #3 -->
+        <div class="mb-5 rounded-lg bg-[#faf1d7] w-80 h-70 md:w-50 md:h-80  hover:drop-shadow-2xl"data-aos="fade-left"data-aos-duration="1500">
+          <img class="pl-5 rounded-lg h-50 w-70" src="menu2.png" alt="">
+          <p class="font-sans text-xl md:text-2xl font-bold text-[#755737] pl-5 text-left ">Cappucino</p>
+          <p class="font-sans text-xs md:text-xl font-normal text-[#755737] pl-5 text-left ">Creamy airy harmony</p>
+        </div>
+        <!-- #4 -->
+        <div class="mb-5 rounded-lg bg-[#faf1d7] w-80 h-70 md:w-50 md:h-80  hover:drop-shadow-2xl"data-aos="fade-left"data-aos-duration="1500">
+          <img class="pl-5 rounded-lg h-50 w-70" src="menu3.png" alt="">
+          <p class="font-sans text-xl md:text-2xl font-bold text-[#755737] pl-5 text-left ">Mocha</p>
+          <p class="font-sans text-xs md:text-xl font-normal text-[#755737] pl-5 text-left ">chocolate-infused sweet blend</p>
+        </div>
+        <!-- #5 -->
+        <div class="mb-5 rounded-lg bg-[#faf1d7] w-80 h-70 md:w-50 md:h-80  hover:drop-shadow-2xl"data-aos="fade-right"data-aos-duration="1500">
+          <img class="pl-5 rounded-lg h-50 w-70" src="menu6.png" alt="">
+          <p class="font-sans text-xl md:text-2xl font-bold text-[#755737] pl-5 text-left ">Crossaint</p>
+          <p class="font-sans text-xs md:text-xlfont-normal text-[#755737] pl-5 text-left ">Buttery flaky classic</p>
+        </div>
+        <!-- #6 -->
+        <div class="mb-5 rounded-lg bg-[#faf1d7] w-80 h-70 md:w-50 md:h-80  hover:drop-shadow-2xl"data-aos="fade-right"data-aos-duration="1500">
+          <img class="pl-5 rounded-lg h-50 w-70" src="menu7.png" alt="">
+          <p class="font-sans text-xl md:text-2xl font-bold text-[#755737] pl-5 text-left ">Chocolate Crossaint</p>
+          
+        </div>
+        <!-- #7 -->
+        <div class="mb-5 rounded-lg bg-[#faf1d7] w-80 h-70 md:w-50 md:h-80  hover:drop-shadow-2xl"data-aos="fade-left"data-aos-duration="1500">
+          <img class="pl-5 rounded-lg h-50 w-70" src="menu8.png" alt="">
+          <p class="font-sans text-xl md:text-2xl font-bold text-[#755737] pl-5 text-left ">Toast Bread </p>
+          <p class="font-sans text-xs md:text-xl font-normal text-[#755737] pl-5 text-left ">Warm simple comfort</p>
+        </div>
+        <!-- #8 -->
+        <div class="mb-5 rounded-lg bg-[#faf1d7] w-80 h-70 md:w-50 md:h-80  hover:drop-shadow-2xl"data-aos="fade-left"data-aos-duration="1500">
+          <img class="pl-5 rounded-lg h-50 w-70" src="menu9.png" alt="">
+          <p class="font-sans text-xl md:text-2xl font-bold text-[#755737] pl-5 text-left ">Caramel Waffel</p>
+          <p class="font-sans text-xs md:text-xl font-normal text-[#755737] pl-5 text-left ">Crispy caramel delight</p>
+        </div>
+        <button class="text-white h-10 w-45 ml-360 pl-4 pr-4 bg-[#ac855b] rounded-3xl hover:border-2 border-[#755737] 
+             hover:text-[#755737]
+            hover:scale-105 hover:transition-all duration-500  hover:cursor-pointer hover:bg-[#faf1d7]"><a href="#menu">See more <i class="fas fa-angle-right "></i> </a> </button>
+      </div>
+        
+      <!-- Best Sellers -->
+      <div class="bg-[#faf1d7] h-570 md:h-200 mt-40 "style="background-image: url('bg.jpg');"data-aos="fade-up"data-aos-duration="1000">      
+        <p class="pt-10 font-sans text-6xl font-bold border-opacity-100 ml-15 md:ml-115 text-[#462e15] mb-15 ">-Best Sellers-</p>
+        <div class="grid gap-2 pt-3 pr-5 ml-10 mr-10 grid-row-4 md:grid md:grid-cols-4 bg-white/100 backdrop-blur-l justify-items-center rounded-2xl">
+         <img class="m-10 transition-all duration-300 rounded-lg mpl-5 md:m-20 h-100 w-70 hover:scale-105" src="best1.jpg" alt="">
+         <img class="m-10 transition-all duration-300 rounded-lg mpl-5 md:m-20 h-100 w-70 hover:scale-105" src="best2.jpg" alt="">
+         <img class="m-10 transition-all duration-300 rounded-lg mpl-5 md:m-20 h-100 w-70 hover:scale-105" src="best3.jpg" alt="">
+         <img class="m-10 transition-all duration-300 rounded-lg mpl-5 md:m-20 h-100 w-70 hover:scale-105" src="best4.jpg" alt="">
+        </div>
+      </div>
+      <div ><img class="mt-5 ml-0 mr-0 w-1000" src="icon.png" alt=""></div>
+    </section>
+    <!-- ---------------------###########################------------------------ -->
+     <div><img src="" alt=""></div>
+    <!-- Contact me : -->
+    <section id="contact" class="w-full mt-0 md:h-150 bg-[#faf1d7] mb-10 h-230" >
+      
+        <p class="pt-10 font-sans text-6xl font-bold border-opacity-100 md:ml-120 text-[#523a21] mb-15 ml-23">
+          <span class="text-[#d4cbaf]">Contact</span> us
+        </p>
+      </div>
+      <div class="flex flex-col gap-10 mt-20 ml-20 md:mb-20 md:flex-row md:flex md:ml-60">
+        <div class="flex items-center justify-center bg-[#9b7750] shadow-lg rounded-3xl w-80 h-80 hover:bg-[#c9a987] hover:drop-shadow-2xl"data-aos="fade-right"data-aos-duration="1500">
+        <iframe class="rounded-3xl " src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1661.4453133754398!2d112.62476557524597!3d-7.936238243442377!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd6294067419899%3A0xab27db9d9fc2ef99!2sNakoa%20Cafe%20Suhat!5e0!3m2!1sen!2sid!4v1763802989567!5m2!1sen!2sid" width="300" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+       </div>
+        <div class=" w-100 h-100">
+          <form action="" class="gap-10 md:gap-5 md:flex md:flex-col">
+            <input class="md:mb-0 mb-3  pl-5 pr-5 pt-3 pb-3 rounded-3xl w-80 border-2 border-[#755737] focus:outline-none focus:border-[#B18659]" type="text" placeholder="Your Name" />
+            <input class="md:mb-0 mb-3 w-50 pl-5 pr-5 pt-3 pb-3 rounded-3xl w-80 border-2 border-[#755737] focus:outline-none focus:border-[#B18659]" type="email" placeholder="Your Email" />
+            <textarea class="md:mb-0 mb-3 w-50 pl-5 pr-5 pt-3 pb-3 rounded-3xl w-80 h-40 border-2 border-[#755737] focus:outline-none focus:border-[#B18659]" placeholder="Your Message"></textarea>
+            <button class="w-30 md:w-40 pt-3 pb-3 bg-[#B18659] text-white font-bold rounded-3xl hover:border-2 border-[#755737] hover:bg-transparent hover:text-[#755737] hover:scale-105 hover:transition-all duration-500 hover:rounded-ss-sm hover:rounded-ee-sm hover:rounded-s-sm hover:rounded-e-sm hover:cursor-pointer">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- ---------------------###########################------------------------ -->
+    <!-- ---------------------###########################------------------------ -->
+      <footer class="bg-[#694b0b] text-white py-10 mt-20">
+      <div class="max-w-6xl px-4 mx-auto">
+        <div class="flex flex-col items-center justify-between md:flex-row">
+          <p class="text-sm">&copy; 2024 Kawan Koran. All rights reserved.</p>
+          <div class="flex mt-4 space-x-4 md:mt-0">
+            <a href="#" class="mx-2 hover:text-white"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="mx-2 hover:text-white"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="mx-2 hover:text-white"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="mx-2 hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+      </footer>
+    <!-- ---------------------###########################------------------------ -->
+    <script src="index.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <script src="
+    https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js
+    "></script>
+    <script>
+     new Splide( '#image-carousel' ).mount();
+    </script>
+ 
+
+</section>
+<!-- <script>
+  function menu(e) {
+    let list = document.querySelector("ul");
+
+    e.name === 'menu' ? (e.name = "close", list.classList.
+    add('top-[80px]') , list. classList.add('opacity-100')  
+    ) :( e.name = "menu" ) , list.classList,remove('top-[80px]'),list.classList.remove('opacity-100')
+  }
+</script> -->
+</body>
+</html>
